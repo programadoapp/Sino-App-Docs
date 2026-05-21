@@ -1,0 +1,67 @@
+site_name: Sino Engine APP
+site_url: https://github.com/programadoapp/Sino-App.github.io
+theme:
+  logo: Assets/logo.png
+  favicon: Assets/logo.png
+  features:
+      - content.code.copy
+      - navigation.tabs
+      - navigation.sections
+  name: material
+  palette:
+    scheme: default
+    primary: blue
+    accent: cyan
+plugins:
+  - search
+  - macros
+nav:
+ - Home: index.md
+ - Introduction: introduction/introduction.md
+ - Documentation: documentation.md
+ - API CSX:
+      - Overview: ApiCSX/csx.md
+      - Shapes: 
+          - Circle : ApiCSX/Shapedocs/circle.md
+          - Content : ApiCSX/Shapedocs/content.md
+          - Rect : ApiCSX/Shapedocs/rect.md
+          - Triangle : ApiCSX/Shapedocs/triangle.md
+          - Page : ApiCSX/Shapedocs/Page.md
+          - Label : ApiCSX/Shapedocs/label.md
+          - Content-Image : ApiCSX/Shapedocs/ContentImage.md
+      - Polygons:
+           - Polygons: ApiCSX/Polygdocs/polygons.md
+      - Brushes:
+           - Brush: ApiCSX/Blushdocs/blush.md
+      - Scripts:
+           - Scripts : ApiCSX/Scriptsdocs/scripts.md
+ - API CES:
+      - Overview: ApiCES/ces.md
+      - Syntax: ApiCES/syntax.md
+      - Variables : ApiCES/variables.md
+      - Conditions : ApiCES/conditions.md
+      - Functions : ApiCES/functions.md
+      - Loops : ApiCES/loops.md
+      - Classes: ApiCES/classes.md
+      - Objects: ApiCES/objects.md
+      - Operators: ApiCES/operators.md
+      - Types: ApiCES/types.md
+      - Modules Import: ApiCES/import.md
+      - Modules include: ApiCES/include.md
+markdown_extensions:
+  - markdown_include.include:
+      base_path: docs
+  - attr_list
+  - md_in_html
+  - pymdownx.highlight:
+      anchor_linenums: true
+      use_pygments: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+extra_css:
+  - styles.css
