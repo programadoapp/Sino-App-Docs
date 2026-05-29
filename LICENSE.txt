@@ -1,0 +1,32 @@
+Software Terms of Use and License
+This license agreement is between you (User) and the Author Thiago Silva Mendes, regarding the Sino / Simulaino software.
+
+1. Intellectual Property and Code Usage
+Copyright: The software, source code (if available), interface, and design are the exclusive property of the Author.
+
+No Cloning: Redistribution, sale, or sublicensing of this software under another name, brand, or visual identity (Rebranding) is strictly prohibited.
+
+Distribution in App Stores: If this software is made available in third-party app stores, it is mandatory to:
+
+Maintain the original name of the application Sino or Simulaino.
+
+Clearly attribute authorship to Thiago Silva Mendes.
+
+Include the author's contact email: devscriptpy@gmail.com.
+
+2. Extensions, Plugins, and Modifications
+Permission: The user is permitted to create, install, and distribute extensions, scripts, or modifications that add features or alter the appearance of the software.
+
+Third-Party Liability: The Author does not review, monitor, or guarantee the security of extensions created by third parties. The installation of any modification is the sole responsibility of the user.
+
+3. Disclaimer (Limitation of Damages)
+Software State: The software is provided "AS IS," without warranties of any kind, express or implied.
+
+Data Loss: The Author is not responsible for any data loss, corrupted projects, deleted files, or malfunctions resulting from the use of the software.
+
+Security: The Author is not responsible for viruses, malware, or any malicious code introduced into the user's system through third-party extensions, themes, or scripts.
+
+Risks: The user assumes all risk when using the software and its extensions.
+
+4. Termination
+Failure to comply with any intellectual property clause (such as reselling the app under a different name) will result in the immediate revocation of the license to use the app and may lead to applicable legal action.
